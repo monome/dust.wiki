@@ -1,0 +1,2 @@
+Design document to hash out how to make sharing of engines and scripts possible.
+This also touches upon engines and scripts included in dust and "third-party" engines and scripts that aren't in dust (yet).
